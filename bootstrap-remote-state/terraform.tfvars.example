@@ -1,0 +1,6 @@
+aws_region         = "us-east-1"
+state_bucket_name  = "felix-terraform-state-UNIQUE-2026"
+lock_table_name    = "terraform-state-locks-felix"
+project_name       = "30day-terraform"
+team_name          = "felix"
+environment        = "dev"
